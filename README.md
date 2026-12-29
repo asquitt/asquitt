@@ -13,6 +13,4 @@ Four of the projects pinned below deal with one question: what does an AI agent 
 
 The fifth, [**cove**](https://github.com/asquitt/cove), is an iPhone planner for adults with ADHD.
 
-None of these are finished products. Each README says what doesn't work yet.
-
-[Portfolio](https://demario-portfolio.demarioasquitt.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/demario-asquitt/) · [Email](mailto:demarioasquitt@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/demario-asquitt/) · [Email](mailto:demarioasquitt@gmail.com)
